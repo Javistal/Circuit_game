@@ -7,7 +7,7 @@
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84)
 ![Версия 0.7.0](https://img.shields.io/badge/версия-0.7.0-E0A050)
 
-![Рабочий стол мастерской](docs/images/desk_full.jpg)
+![Рабочий стол мастерской](img/desk_full.jpg)
 
 ## Как проходит ремонт
 
@@ -27,11 +27,11 @@
 
 | Начало игры | Лампа выключена |
 |---|---|
-| ![Стол в начале игры](docs/images/desk_start.jpg) | ![Стол с выключенной лампой](docs/images/desk_night.jpg) |
+| ![Стол в начале игры](img/desk_start.jpg) | ![Стол с выключенной лампой](img/desk_night.jpg) |
 
 | Студия | Лампа | Ночь |
 |---|---|---|
-| ![Плата, режим «Студия»](docs/images/board_studio.jpg) | ![Плата, режим «Лампа»](docs/images/board_lamp.jpg) | ![Плата, режим «Ночь»](docs/images/board_night.jpg) |
+| ![Плата, режим «Студия»](img/board_studio.jpg) | ![Плата, режим «Лампа»](img/board_lamp.jpg) | ![Плата, режим «Ночь»](img/board_night.jpg) |
 
 Изображения отрисованы кодом игры на компьютере, это не снимки экрана телефона.
 
@@ -80,7 +80,7 @@ app/src/main/
     └── ui/               экраны игры
         └── board3d/      3D-движок, платы и стол
 database/                 исходные дампы MySQL и описание схемы
-docs/images/              изображения для этого файла
+img/                      изображения для этого файла
 ```
 
 - **Правила отделены от Android.** `GameEngine` и расчёты 3D-сцен написаны на чистом Kotlin, поэтому проверяются обычными тестами.
